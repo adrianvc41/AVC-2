@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica 6 - Mi póster</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+<body>
+<script>
+let img; 
+
+function preload() {
+  // Usamos una imagen online de prueba para que no se quede bloqueado el "Loading..."
+  img = loadImage("https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe" );
+}
+
+function setup() {
+  createCanvas(800, 500);  
+  background(235, 120, 15);
+  noStroke();
+
+  // Título situado en el centro horizontal
+  textSize(28);
+  textAlign(CENTER, TOP);
+  fill(50, 145, 115);
+  text("Zero parades from dead spies", 400, 30);
+
+  // Subtítulo
+  textSize(16);
+  fill(25, 55, 95);
+  text("Cuando todo el arte se junta en una sola obra", 400, 75);
+
+  // Etiquetas próximas a las cuatro esquinas (triángulos amarillos)
+  fill(255, 185, 30);
+  triangle(0, 0, 30, 0, 0, 30);
+  triangle(0, 500, 30, 500, 0, 470);
+  triangle(800, 0, 770, 0, 800, 30);
+  triangle(800, 500, 770, 500, 800, 470);
+  
+  //arcos
+  noFill();
+  
+  arc(200,250,100,300,HALF_PI,3*HALF_PI);
+
+  // Círculo central con la imagen recortada dentro
+  let x = 400;
+  let y = 250;
+  let radio = 90; 
+
+  push(); 
+  drawingContext.beginPath();
+  drawingContext.arc(x, y, radio, 0, TWO_PI);
+  drawingContext.clip(); 
+
+  imageMode(CENTER);
+  image(img, x, y, radio * 2, radio * 2);
+  pop(); 
+}
+</script>
+</body>
+</html>
+

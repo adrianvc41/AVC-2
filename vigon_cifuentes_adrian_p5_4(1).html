@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica 4 - Circunferencias y arcos</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+<body>
+<script>
+function setup() {
+  createCanvas(400, 400);
+  background(255);
+
+stroke(0);
+strokeWeight(2);
+
+//Cabeza
+fill(255, 255, 0);
+circle(200,200,200);
+
+//Ojos
+stroke(0);
+strokeWeight(20);
+point(175,175);
+point(225,175);
+
+//Cejas
+stroke(0);
+strokeWeight(3);
+arc(175,140,30,10,PI,0);
+arc(225,140,30,10,PI,0);
+
+//Boca
+stroke(0);
+strokeWeight(4);
+arc(200,250,60,30,PI,0);
+
+
+}
+</script>
+</body>
+</html>
+

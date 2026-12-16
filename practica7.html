@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica 7 - Posiciones y tamaños</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+<body>
+<script>
+function setup() {
+  createCanvas(300, 200);
+  background(225, 240, 255);
+
+
+  // Cabeza: centro y diámetro escritos a mano.
+  stroke(40);
+  strokeWeight(4);
+  fill(255, 220, 60);
+  circle(300, 200, 280);
+
+
+  // Ojos con coordenadas y tamaños fijos.
+  noStroke();
+  fill(25);
+  circle(245, 165, 24);
+  circle(355, 165, 24);
+
+
+  // Sonrisa fija.
+  noFill();
+  stroke(40);
+  strokeWeight(6);
+  arc(300, 225, 150, 100, 0, PI);
+}
+</script>
+</body>
+</html>
+
